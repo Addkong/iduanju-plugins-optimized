@@ -427,10 +427,10 @@
   {
    "id": "com.idj.bundled.hanxiucao",
    "name": "含羞草",
-   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@main/plugins/com.idj.bundled.hanxiucao.idjplugin",
+   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@main/plugins/com.idj.bundled.hanxiucao.idjplugin?v=1.1.18",
    "type": "video",
    "adult": true,
-   "version": "1.1.17",
+   "version": "1.1.18",
    "description": "含羞草 片源（优化版：请求缓存去重、失败重试、返回清洗与明确报错；免费公开内容，成人内容需在片源管理打开）"
   },
   {
