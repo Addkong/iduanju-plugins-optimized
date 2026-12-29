@@ -652,7 +652,7 @@
   {
    "id": "com.idj.hanxiuchaoxinban",
    "name": "含羞草新版",
-   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@main/plugins/hanxiuchaoxinban.idjplugin?v=1.0.1",
+   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@89ecda0277cfab720b163058071fb09c1034d6e4/plugins/hanxiuchaoxinban.idjplugin?v=1.0.1",
    "type": "video",
    "adult": true,
    "version": "1.0.1",
@@ -661,7 +661,7 @@
   {
    "id": "com.idj.kuaimaoshipin",
    "name": "快猫视频",
-   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@main/plugins/kuaimaoshipin.idjplugin?v=1.0.0",
+   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@89ecda0277cfab720b163058071fb09c1034d6e4/plugins/kuaimaoshipin.idjplugin?v=1.0.0",
    "type": "video",
    "adult": true,
    "version": "1.0.0",
