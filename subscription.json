@@ -652,7 +652,7 @@
   {
    "id": "com.idj.hanxiuchaoxinban",
    "name": "含羞草新版",
-   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@main/plugins/hanxiuchaoxinban.idjplugin?v=1.0.2",
+   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@bfb4f8062fd7ee5350c20d644dae475299b93580/plugins/hanxiuchaoxinban.idjplugin?v=1.0.2",
    "type": "video",
    "adult": true,
    "version": "1.0.2",
