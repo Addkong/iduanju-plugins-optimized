@@ -652,10 +652,10 @@
   {
    "id": "com.idj.hanxiuchaoxinban",
    "name": "含羞草新版",
-   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@89ecda0277cfab720b163058071fb09c1034d6e4/plugins/hanxiuchaoxinban.idjplugin?v=1.0.1",
+   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@main/plugins/hanxiuchaoxinban.idjplugin?v=1.0.2",
    "type": "video",
    "adult": true,
-   "version": "1.0.1",
+   "version": "1.0.2",
    "description": "含羞草新版 片源（优化版v5新增：手写插件，新域名后端，免费公开内容，成人内容需在片源管理打开）"
   },
   {
