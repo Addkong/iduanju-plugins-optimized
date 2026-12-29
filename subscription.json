@@ -1,5 +1,5 @@
 {
- "name": "蝴蝶影视 Hamo（优化版v4）",
+ "name": "蝴蝶影视 Hamo（优化版v5）",
  "plugins": [
   {
    "id": "com.idj.cg.chiguaquanjiatong",
@@ -648,6 +648,24 @@
    "adult": true,
    "version": "1.0.6",
    "description": "AV01 片源（优化版v4：封面链路与原版一致，补齐封面域名权限；免费公开内容，成人内容需在片源管理打开）"
+  },
+  {
+   "id": "com.idj.hanxiuchaoxinban",
+   "name": "含羞草新版",
+   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@main/plugins/hanxiuchaoxinban.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "含羞草新版 片源（优化版v5新增：手写插件，新域名后端，免费公开内容，成人内容需在片源管理打开）"
+  },
+  {
+   "id": "com.idj.kuaimaoshipin",
+   "name": "快猫视频",
+   "manifest": "https://cdn.jsdelivr.net/gh/Addkong/iduanju-plugins-optimized@main/plugins/kuaimaoshipin.idjplugin?v=1.0.0",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": "快猫视频 片源（优化版v5新增：手写插件，只播免费内容，成人内容需在片源管理打开）"
   }
  ]
 }
